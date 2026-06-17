@@ -1,64 +1,31 @@
-# Jan Drishti – Civic Issue Reporting & Resolution Platform
+# Welcome to SIH-2025 project
 
-## Overview
-Jan Drishti is a Smart India Hackathon 2025 project designed to bridge the gap between citizens and local authorities by providing a centralized platform for reporting, tracking, and resolving civic issues.
+# Jan Dristi - Civic Issue Tracking System 
 
-The platform allows users to report problems such as potholes, garbage accumulation, water leakage, streetlight failures, and other public infrastructure concerns while enabling authorities to monitor and manage complaints efficiently.
-
-## Live Demo
-https://jan-drishti-sih-2025.vercel.app/
+Jan Dristi is a civic issue reporting web application where users can report local problems, track issue status, earn badges, and submit feedback.
 
 ## Features
 
-- Citizen Issue Reporting
-- Real-Time Complaint Tracking
-- Status Updates
-- Interactive Dashboard
-- Location-Based Reporting
-- Complaint Categorization
-- User-Friendly Interface
-- Responsive Design
-- Analytics & Insights
-- Authority Monitoring Panel
-
-## Problem Statement
-
-Citizens often face difficulties in reporting civic issues due to fragmented communication channels, lack of transparency, and delayed resolutions.
-
-Jan Drishti provides a unified platform that streamlines issue reporting, tracking, and resolution processes.
-
-## Solution
-
-The platform enables:
-
-- Quick issue registration
-- Transparent complaint lifecycle tracking
-- Improved communication between citizens and authorities
-- Data-driven governance
-- Faster resolution of public issues
+- User sign up and sign in
+- Report civic issues with photo, category, address, and location
+- Track submitted issues
+- Status updates for issues
+- Badge system: Bronze, Silver, and Gold
+- Feedback and rating system
+- Clean responsive UI
 
 ## Tech Stack
 
-### Frontend
-- React.js
+- React
 - TypeScript
 - Vite
 - Tailwind CSS
 - ShadCN UI
+- LocalStorage for demo data
+- Database: Supabase PostgreSQL
 
-### Backend / Services
-- Supabase
-
-### Additional Libraries
-- React Router
-- React Query
-- Recharts
-- Radix UI
-- Lucide React
-
-## Installation
-
-### Clone Repository
+## Project Setup
 
 ```bash
-git clone https://github.com/Shashankawasthi026/Jan-Drishti-SIH-2025.git
+npm install
+npm run dev
